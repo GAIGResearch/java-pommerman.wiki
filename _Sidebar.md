@@ -10,6 +10,7 @@
     - [[Game Parameters|Game-Parameters]] 
     - [[AI Players|AI-Players]]
     - [[Heuristics|Heuristics]] 
+    - [[Optimizing Agent Parameters|Optimizing-Agent-Parameters]] 
 - Docker
     - [[Running Docker Agents in Py-Pommerman|Running-Py-Pommerman-Docker-Agents]]  
     - [[Running Docker Agents in Java-Pommerman|Running-Java-Pommerman-Docker-Agents]]  
