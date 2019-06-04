@@ -1,7 +1,7 @@
 The framework is structured as follows:
 
-* [**core**](../../tree/master/src/core) - Package contains core game classes and some *Test.java classes running unit tests on various functionality.
-  - [Game.java](../../blob/master/src/core/Game.java) - Contains main game functionality (i.e. running instances of games)
+* [**core**](../tree/master/src/core) - Package contains core game classes and some *Test.java classes running unit tests on various functionality.
+  - [Game.java](../blob/master/src/core/Game.java) - Contains main game functionality (i.e. running instances of games)
   - [GameState.java](../../blob/master/src/core/GameState.java) - Contains all information for a game state, including a ForwardModel object. It's used by the agents to interact with the game.
   - [ForwardModel.java](../../blob/master/src/core/ForwardModel.java) - Contains main engine functionality for advancing a state.
   - [**gameConfig**](../../tree/master/src/core/gameConfig) - Package contains game configuration objects which define victory conditions
