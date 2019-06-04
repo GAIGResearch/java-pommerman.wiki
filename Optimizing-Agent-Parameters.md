@@ -4,6 +4,8 @@ In order for an AI player to be compatible with the NTBEA tuning process, it mus
 * extend from `ParameterizedPlayer.java` instead of `Player.java` and implement `reset(seed, playerID)` as an extra method.
 * bundle its parameters in a class extending from `ParameterSet.java` and implement the methods required for extracting, setting and translating parameters.
 
+In the framework, currently RHEA and MCTS implementations only are compatible.
+
 # How to run
 
 ## Step 1
