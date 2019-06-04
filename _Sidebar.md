@@ -11,6 +11,7 @@
     - [[AI Players|AI-Players]]
     - [[Heuristics|Heuristics]] 
     - [[Optimizing Agent Parameters|Optimizing-Agent-Parameters]] 
+	- [[Creating AI Players|Creating-an-AI-Player]]
 - Docker
     - [[Running Docker Agents in Py-Pommerman|Running-Py-Pommerman-Docker-Agents]]  
     - [[Running Docker Agents in Java-Pommerman|Running-Java-Pommerman-Docker-Agents]]  
