@@ -3,7 +3,7 @@ This page contains details of game rules.
 # Game Set-up
 
 * Randomly generated 11x11 symmetric board. Accessible paths to all other agents. Board generation in _playground/pommerman/utility.py_ (randomly placed power-ups underneath wooden walls, only 1 item per tile; rigid and wood walls randomly placed 2 at a time for symmetry x,y <-> y,x; walls not placed next to agent starting positions; some wood blocks have hardcoded positions to provide guaranteed passage to other agents; regenerate board if some parts of the board are inaccessible).
-* Collapsing boards: if the board is 13x13 and ring is 0, then the the ring of the first row, last row, first column, and last column is all going to be turned into rigid walls. All agents in that ring die and all bombs are removed without detonating. For further rings, the values get closer to the center.
+* Collapsing boards: starting at game tick 500, the walls close in from the outside of the board every certain number of ticks. That is, the bordering tiles (first row, last row, first column and last column) turn into rigid walls first, followed by those increasingly closer to the center. All agents caught in bordering tiles when they turn into rigid walls die, and all bombs are removed without detonating.
 * 4 agents, 1 in each corner
 * If teams, teammate is in the kitty corner (opposite quadrant diagonally)
 * 9 types of **tiles**:
