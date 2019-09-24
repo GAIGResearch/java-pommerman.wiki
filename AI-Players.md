@@ -49,7 +49,7 @@ This agent is a rule based system that mimics the Simple Agent of the original P
 
 > OSLAPlayer(seed, playerID)
 
-This agent uses the FM to simulate the effects of all 6 actions available from the current state. Each one of these future states is evaluated with a heuristic, which provides a numerical score for it. The action that led to the highest score is applied in the game, ties broken uniformly at random.
+This agent uses the Forward Model (FM) to simulate the effects of all 6 actions available from the current state. Each one of these future states is evaluated with a heuristic, which provides a numerical score for it. The action that led to the highest score is applied in the game, ties broken uniformly at random.
 
 # Monte Carlo Tree Search
 
